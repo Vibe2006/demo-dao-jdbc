@@ -15,7 +15,7 @@ public interface SellerDao {
 	
 	Seller findById(Integer id);
 	
-	List<Department> findAll();
+	List<Seller> findAll();
 	
 	List<Seller> findByDepartment(Department department);
 }
